@@ -114,7 +114,23 @@ npx serve .
 Open **http://localhost:3000** in your browser 🎉
 
 ---
+  ## 📸 Screenshots
 
+### 🔐 Login Page
+![Login Page](screenshots/login.png)
+
+### 🏠 Citizen Dashboard
+![Citizen Dashboard](screenshots/citizen-dashboard.png)
+
+### 📝 Report an Issue
+![Report Issue](screenshots/report-issue.png)
+
+### 🗺️ Issue Detail & Map View
+![Issue Detail](screenshots/issue-detail.png)
+
+### 🏛️ Authority Dashboard
+![Authority Dashboard](screenshots/authority-dashboard.png)
+---
 ## 🌐 Services & Ports
 
 | Service | Port | Description |
